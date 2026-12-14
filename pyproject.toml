@@ -1,0 +1,4 @@
+[project]
+name = "dulob"
+version = "0.1.0"
+description = "dulob - query sort for URLs, in Python"
